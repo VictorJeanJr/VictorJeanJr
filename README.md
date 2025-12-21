@@ -36,6 +36,8 @@ $ run
 
 [-] Manage DNS, SSL, Network, Firewall and Website
 
+[!] Stack: Kotlin, MySQL/SQLite or MongoDB, Redis/Valkey | Web: Nuxt 
+
 [+] OS: Linux -> Kali / Ubuntu | Desktop: Win10 / Arch Linux
                    
 ````

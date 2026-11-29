@@ -1,43 +1,10 @@
-````
-kali@kali:~$ python3 /home/dr1nkwat3r/readme.py
+<!-- O terminal é um SVG próprio gerado por tools/gen.py: edite os textos lá e rode `python3 tools/gen.py`. -->
 
-                                ,d                          
-                                88                          
-8b      db      d8 ,adPPYYba, MM88MMM ,adPPYba, 8b,dPPYba,  
-`8b    d88b    d8' ""     `Y8   88   a8P_____88 88P'   "Y8  
- `8b  d8'`8b  d8'  ,adPPPPP88   88   8PP""""""" 88          
-  `8bd8'  `8bd8'   88,    ,88   88,  "8b,   ,aa 88          
-    YP      YP     `"8bbdP"Y8   "Y888 `"Ybbd8"' 88   
-    
+<p align="right">🇧🇷 <b>Português</b> · <a href="https://github.com/VictorJeanJr/VictorJeanJr/blob/main/README.en.md">🇺🇸 English</a></p>
 
-$ set action GETDEVICEINFO 
-$ run
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-pt-dark.svg">
+  <img src="assets/terminal-pt-light.svg" width="100%" alt="Victor Jean, desenvolvedor de software no Brasil e criador da KiLabs. Sistemas para quem vende: fiscal (NF-e, NFC-e, NFS-e), checkout, PDV e gestão, do banco de dados e da API ao painel web e ao app desktop. Projetos lançados da KiLabs: KiCart, carrinho e checkout para produtos digitais; KiFiscal, emissor de NF-e, NFC-e e NFS-e por API e pelo navegador; KiBusiness, ERP e ponto de venda para pequenos negócios; KiMarket, ponto de venda para mercadinhos. Em andamento: IA própria e futuros projetos da KiLabs. Stack: Kotlin, Java, TypeScript, Python, Bash, Spring Boot, Ktor, Gradle, Next.js, React, Compose Multiplatform, PostgreSQL, Redis, SQLite, Docker, Linux, Cloudflare; Claude e Codex como auxílio. Sistema CachyOS com fish e zsh. Contato: contato@kicart.io, labs.kicart.io.">
+</picture>
 
-[+] 127.0.0.1:25565 - Name: Victor Jean
-[+] Scanned 1 of 1 hosts (100% complete)
-
-[+] Informations:
-
-[-] Web & Software Developer | CyberSecurity
-
-$ set action GETAPPSLIST
-$ run
-
-[+] Scanned 7 of 7 (100% complete)
-
-[-] REST API or WebSocket (HTTP or tcp) -> Golang, Spring Boot, Ktor, Netty and JavaScript
-[-] Web Developer -> HTML5, CSS3, JavaScript, React (NextJS), Nuxt, and KVision with JS
-[-] Programming languages -> Java/Kotlin (Principal), Typescript, Python, Bash Script
-
-[-] Discord Bot -> JDA
-[-] Database-> MySQL, SQLite, MongoDB and Redis
-
-[-] Experience AWS, Cloudflare and Google Cloud
-
-[-] Manage DNS, SSL, Network, Firewall and Website
-
-[!] Stack: Kotlin, MySQL/SQLite or MongoDB, Redis/Valkey | Web: Nuxt 
-
-[+] OS: Linux -> Kali / Ubuntu | Desktop: Win10 / Arch Linux
-                   
-````
+<p align="center">📫 <a href="mailto:contato@kicart.io">contato@kicart.io</a> · 🌐 <a href="https://labs.kicart.io">labs.kicart.io</a></p>

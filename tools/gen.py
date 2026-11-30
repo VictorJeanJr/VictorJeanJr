@@ -87,9 +87,9 @@ DROP = [
 
 ICONS = [("cart", "water"), ("fiscal", "prompt"), ("business", "accent"), ("market", "warn")]
 LOGO_ROWS = [
-    [("kotlin", "Kotlin"), ("openjdk", "Java"), ("typescript", "TypeScript"), ("python", "Python"), ("gnubash", "Bash")],
+    [("kotlin", "Kotlin"), ("openjdk", "Java"), ("typescript", "TypeScript"), ("python", "Python"), ("rust", "Rust"), ("gnubash", "Bash")],
     [("springboot", "Spring Boot"), ("ktor", "Ktor"), ("gradle", "Gradle")],
-    [("nextdotjs", "Next.js"), ("react", "React"), ("jetpackcompose", "Compose Multiplatform")],
+    [("nextdotjs", "Next.js"), ("react", "React"), ("jetpackcompose", "Compose Multiplatform"), ("tauri", "Tauri")],
     [("postgresql", "PostgreSQL"), ("redis", "Redis"), ("sqlite", "SQLite")],
     [("docker", "Docker"), ("linux", "Linux"), ("cloudflare", "Cloudflare")],
     [("claude", "Claude"), ("prompt", "Codex")],

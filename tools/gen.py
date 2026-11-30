@@ -99,7 +99,7 @@ EMAIL, SITE = "contato@kicart.io", "labs.kicart.io"
 TEXT = {
     "pt": dict(
         fetch=[("Nome", "Victor Jean"), ("Função", "desenvolvedor de software"), ("Empresa", "KiLabs · criador"),
-               ("Local", "Brasil"), ("Linguagens", "Kotlin · Java · TypeScript"), ("Sistema", "CachyOS (Arch)"),
+               ("Local", "Brasil"), ("Linguagens", "Kotlin · Java · TypeScript · Rust"), ("Sistema", "CachyOS (Arch)"),
                ("Shell", "fish/zsh"), ("IA", "Claude · Codex · IA própria (em andamento)")],
         about_cmd="cat sobre.txt",
         about=["sistemas para quem vende: fiscal (NF-e, NFC-e, NFS-e), checkout, PDV e gestão.",
@@ -118,7 +118,7 @@ TEXT = {
     ),
     "en": dict(
         fetch=[("Name", "Victor Jean"), ("Role", "software developer"), ("Company", "KiLabs · founder"),
-               ("Location", "Brazil"), ("Languages", "Kotlin · Java · TypeScript"), ("OS", "CachyOS (Arch)"),
+               ("Location", "Brazil"), ("Languages", "Kotlin · Java · TypeScript · Rust"), ("OS", "CachyOS (Arch)"),
                ("Shell", "fish/zsh"), ("AI", "Claude · Codex · own AI (in progress)")],
         about_cmd="cat about.txt",
         about=["software for sellers: Brazilian invoicing (NF-e, NFC-e, NFS-e), checkout, POS and management.",
